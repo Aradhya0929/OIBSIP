@@ -1,0 +1,327 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f9fc;
+color:#333;
+}
+
+/* Navbar */
+
+header{
+position:sticky;
+top:0;
+background:#fff;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#4b49ac;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#4b49ac;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:90px 8%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero-text span{
+color:#4b49ac;
+}
+
+.hero-text h3{
+margin-bottom:20px;
+font-size:26px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:30px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#4b49ac;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-right:20px;
+margin-top:15px;
+transition:.3s;
+border:none;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#2d2b7d;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+width:350px;
+height:350px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid #4b49ac;
+box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+/* About */
+
+.about{
+padding:80px 10%;
+text-align:center;
+background:white;
+}
+
+.about h2{
+font-size:40px;
+margin-bottom:25px;
+color:#4b49ac;
+}
+
+.about p{
+font-size:18px;
+line-height:30px;
+}
+
+/* Skills */
+
+.skills{
+padding:80px 8%;
+text-align:center;
+}
+
+.skills h2{
+font-size:40px;
+margin-bottom:40px;
+color:#4b49ac;
+}
+
+.skill-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill{
+padding:15px 35px;
+background:#4b49ac;
+color:white;
+border-radius:30px;
+font-weight:600;
+}
+
+/* Projects */
+
+.projects{
+padding:80px 8%;
+background:white;
+text-align:center;
+}
+
+.projects h2{
+font-size:40px;
+margin-bottom:40px;
+color:#4b49ac;
+}
+
+.project-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.project-card{
+    width:330px;
+    min-height:320px;
+    background:#f8f9fc;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+    padding:30px;
+    text-align:center;
+    transition:0.3s;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card h3{
+    margin-bottom:20px;
+    color:#333;
+    font-size:20px;
+}
+
+.project-card p{
+    line-height:30px;
+    font-size:17px;
+    flex:1;
+}
+
+.project-card a{
+    margin-top:10px;
+    text-decoration:none;
+    color:#4b49ac;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* Contact */
+
+.contact{
+padding:80px 8%;
+text-align:center;
+}
+
+.contact h2{
+font-size:40px;
+margin-bottom:40px;
+color:#4b49ac;
+}
+
+form{
+max-width:600px;
+margin:auto;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:15px;
+margin:12px 0;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+textarea{
+resize:none;
+}
+
+.contact-info{
+margin-top:30px;
+font-size:18px;
+line-height:35px;
+}
+
+.social{
+margin-top:35px;
+}
+
+.social i{
+font-size:30px;
+margin:15px;
+color:#4b49ac;
+cursor:pointer;
+transition:.3s;
+}
+
+.social i:hover{
+color:#2d2b7d;
+transform:scale(1.2);
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav ul li{
+margin:10px;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero-image img{
+width:260px;
+height:260px;
+margin-bottom:30px;
+}
+
+}
